@@ -83,3 +83,8 @@
 - Reel prodotto 8-14/12 creati (14 post). Outboard 12/12: caption corretta per nautica (non "auto/tagliando").
 - Verifica: ogni giorno 8/11-14/12 ha storia 12:30 + 19:00 + feed IG/FB. Restano dello stile vecchio solo i caroselli 10/11 e 11/11 e i contenuti 2-7/11.
 - Prossimo giorno scoperto: 15/12.
+
+## 2026-11-08 (domenica) — controllo copertura
+- Metricool: programmazione verificata fino al 14/12 (36 giorni davanti a oggi, soglia 21): nessun nuovo contenuto creato in questo giro. Prossimo giorno scoperto: 15/12 (da coprire entro domenica 22/11 o 29/11 per restare sopra i 21 giorni).
+- Numeri: i primi Reel prodotto partono il 9/11, nessun dato nuovo da valutare. Confronto views/retention Reel 9-14/11 da fare domenica 15/11 (benchmark 126 views IG).
+- "Bilancio del mese": non dovuto oggi (domenica che precede il 1/12 = 29/11); bozza gia' in repo, da programmare solo con dati sufficienti.

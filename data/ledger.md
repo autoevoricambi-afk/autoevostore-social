@@ -88,3 +88,9 @@
 - Metricool: programmazione verificata fino al 14/12 (36 giorni davanti a oggi, soglia 21): nessun nuovo contenuto creato in questo giro. Prossimo giorno scoperto: 15/12 (da coprire entro domenica 22/11 o 29/11 per restare sopra i 21 giorni).
 - Numeri: i primi Reel prodotto partono il 9/11, nessun dato nuovo da valutare. Confronto views/retention Reel 9-14/11 da fare domenica 15/11 (benchmark 126 views IG).
 - "Bilancio del mese": non dovuto oggi (domenica che precede il 1/12 = 29/11); bozza gia' in repo, da programmare solo con dati sufficienti.
+
+## 2026-11-15 (domenica) — controllo copertura e numeri Reel
+- Metricool: programmazione completa fino al 14/12 (29 giorni davanti a oggi, soglia 21; 4 post/giorno = feed IG+FB + 2 storie). Nessun nuovo contenuto creato in questo giro. Prossimo giorno scoperto: 15/12 (da coprire entro domenica 29/11 per restare sopra i 21 giorni).
+- Numeri IG, Reel/video 9-14/11 (Metricool, views/reach): 9/11 WR Forward 28/24; 9/11 "Lunedi Libretto" 35/33; 12/11 Magnatec A5 19/18; 13/11 serie "ACEA C2 o C3?" 64/55 (migliore); 14/11 Digitek 0W-30 30/28. Interazioni, salvataggi, condivisioni = 0 su tutti; retention non disponibile. Nessuno batte il benchmark 126 views (GM dexos2, 23/10).
+- Osservazione (volumi bassi, nessuna conclusione forte): il Reel di serie/confronto (ACEA C2 o C3) ha circa il doppio dei Reel prodotto singolo (19-30 views). Da verificare con i Reel di serie del 18/11 e 24/11 prima di spostare il mix.
+- "Bilancio del mese": non dovuto oggi (domenica che precede il 1/12 = 29/11).

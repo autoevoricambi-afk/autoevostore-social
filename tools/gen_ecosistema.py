@@ -33,7 +33,7 @@ FEED = {
  '2026-12-10': ('R', 'gm_dexos2'), '2026-12-11': ('R', 'edge_ll_0w30'), '2026-12-12': ('R', 'outboard'),
  '2026-12-13': ('R', 'mannol_atf'), '2026-12-14': ('R', 'magnatec_0w30_d'),
 }
-LINEUPS = [['castrol_edge_ll3_5w30', 'mobil1_esp_5w30', 'petronas_xs_5w30'], ['selenia_wr_forward_0w30', 'total_ineo_mc3', 'mannol_longlife_504_507'],
+LINEUPS = [['castrol_edge_ll3_5w30', 'mobil1_esp_5w30', 'petronas_xs_5w30'], ['selenia_wr_pure_energy_5w30', 'total_ineo_mc3', 'mannol_longlife_504_507'],
            ['castrol_magnatec_5w30_a5', 'selenia_multipower_gas', 'castrol_edge_td_5w40'], ['bmw_twinpower_ll04_0w30', 'castrol_edge_0w20_c5', 'selenia_20k_10w40'],
            ['mannol_8118', 'castrol_transmax_axle_80w90', 'mannol_atf_dexron3']]
 PALS = ['cyan', 'violet', 'amber']

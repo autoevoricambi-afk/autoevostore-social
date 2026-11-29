@@ -101,3 +101,15 @@
 - Controllo Shopify (status:active): WR Forward 0W-30 ha scorta 0 (Reel gia' pubblicato il 9/11: non riproporlo finche' non torna in scorta); BMW TwinPower LL-04 scorta 2 e ENI i-Sigma E7 20 L scorta 2 (post 30/12 usa la latta da 20 L: formato fuori regola foto + scorta bassa); WRC Premium 10W-40 5 L scorta 0 (non usato).
 - Da decidere dal titolare: il post feed del 6/1 (IG+FB) e' Selenia ECO2 PLUS 0W-20, che su Shopify e' ACTIVE con scorta 20 ma il runbook vieta i Selenia 0W-20 (archiviati). Non modificato senza conferma.
 - "Bilancio del mese": prossima domenica (29/11) = domenica che precede il 1/12. Dati IG ancora molto bassi: valutare allora se ci sono dati sufficienti.
+
+## 2026-11-29 (domenica) — programmazione 30/11-20/12
+- Situazione trovata su Metricool: tutto il calendario Reel/storie 26/11-14/12 creato da noi risultava sostituito il 24-25/11 (da altra chat/titolare) da una campagna "kit tagliando" (utm_campaign ae_tagliando_shop_2026, testi con "Shop del profilo", senza hashtag e senza chiusura "autoevostore.it (link in bio)"): feed a giorni alterni 1/12 (Reel Golf VII), 3/12 (Mannol 5 L), 5/12 (Panda 1.0 Hybrid), 8/12 (Fiesta), 10/12 (FANFARO 5 L), 12/12 (Corsa D), 15/12 (Polo), + alcune storie 2/12, 11/12, 13/12 (17:45 FB / 19:15 IG). Non toccati. 29/11 e 30/11 erano vuoti, dal 16/12 niente.
+- Programmato (IG REEL + FB REEL separati, storie FB+IG insieme, solo giorni senza feed della campagna kit): 
+  - Reel 18:30: 30/11 serie "Stesso 5W-40", 2/12 EDGE LL III, 4/12 Transmax, 6/12 K Pure, 7/12 Petronas AV, 9/12 Mannol 8118, 11/12 EDGE 0W-30 LL, 13/12 Mannol ATF, 14/12 Magnatec 0W-30 D (video gia' pronti, mai pubblicati).
+  - Reel gancio nuovo (tools/gen_dic2.py, media/reels-prodotto/*_b): 16/12 Digitek 0W-30, 17/12 WR Diesel, 18/12 Mannol LL 504/507, 19/12 12:00 WR Pure Energy, 20/12 Magnatec A5. Rientro dopo 4+ settimane (deroga del titolare sui Reel).
+  - Storie 12:30 e 19:00 ogni giorno 30/11-20/12 (teaser/recap sigle sui giorni Reel; servizio/engagement sui giorni feed-kit: tools/gen_dic3.py). Saltato il 19:00 del 2/12, 11/12, 13/12 (storia gia' presente alle 19:15). Fuori scorta tolto dai lineup: Selenia WR Forward 0W-30.
+- Non programmato: 8/12 BMW LL-04 (scorta 2, giorno gia' coperto dal kit), Reel di prodotti 0 scorta (WR Forward, WRC Premium 5 L). Bilancio del mese: NON programmato (dati IG insufficienti).
+- Numeri IG Reel 22-28/11 (Metricool, views/reach/tempo medio visione s, ordine cronologico presumibile 22/11 Multipower, 23/11 20K, 26/11 Panda kit): 28/26/2,0; 14/12/2,3; 43/40/2,2. Interazioni, salvataggi, condivisioni = 0. Nessuno batte il benchmark 126 views. Volumi bassi, nessuna conclusione sui formati.
+- Controllo: tutti i link e le sigle usati vengono da data/reel_prodotto_plan.json e titoli Shopify ACTIVE con scorta>0 (verifica 29/11); QC regole fisse sui payload: 0 problemi.
+- Prossimo giorno scoperto per storie/Reel: 21/12 (coprire entro 6/12 fino ad almeno 27/12). Servono Reel con gancio nuovo per i prodotti rimasti.
+- Da decidere dal titolare: la campagna kit usa testi/UTM diversi dal runbook; scorte basse BMW LL-04 (2), ENI i-Sigma 20 L (2).

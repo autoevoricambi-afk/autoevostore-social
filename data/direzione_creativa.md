@@ -1,8 +1,8 @@
 # Direzione creativa AUTO EVO STORE
 
 STATO: APPROVATA da Ivan il 1/12/2026 (messaggio in chat: "fai tutto, prendi le cose migliori e configurami tutto al 100%"; confermata con "porta a termine il piano ora").
-MODALITA_PUBBLICAZIONE: programma
-(valori ammessi: `programma` = l'incarico settimanale programma direttamente su Metricool; `bozza` = carica come bozza e aspetta l'ok di Ivan nell'app; `report` = solo report, nessuna modifica a Metricool. Ivan può cambiare questa riga quando vuole.)
+MODALITA_PUBBLICAZIONE: bozza
+(messa su "bozza" il 1/12 sera dopo la revisione di Ivan: nessuna programmazione senza la sua approvazione. Valori ammessi: `programma` = l'incarico settimanale programma direttamente su Metricool; `bozza` = carica come bozza e aspetta l'ok di Ivan nell'app; `report` = solo report, nessuna modifica a Metricool. Ivan può cambiare questa riga quando vuole.)
 
 ## Perché (dati Metricool 6/10-1/12/2026)
 - Circa 88% degli spettatori dei Reel IG scorre via entro 3 secondi; tempo medio di visione 1-5,5 s; 0 salvataggi e 0 condivisioni su 22 Reel e 31 post.
@@ -37,21 +37,21 @@ MODALITA_PUBBLICAZIONE: programma
 - Obiettivo del primo mese: scorrimento entro 3 s sotto l'80%, primi salvataggi e condivisioni. Cambiare una sola variabile alla volta.
 
 ## Aggiornamento 1/12/2026 dalla ricerca (reports/Design e marketing social lubrificanti.md)
-Valgono per tutti i nuovi contenuti, a partire dal 21/12; i contenuti 2-20/12 restano come sono.
-- Caroselli: 2 a settimana fissi (nel settore auto portano più interazioni e salvataggi dei Reel). La slide 2 è una seconda apertura. Se dall'app si può, aggiungere musica al carosello.
+Stato account (Metricool, 30/11/2026): Instagram 9 follower, Facebook 18. I benchmark del report riguardano account molto più grandi: ogni punto qui sotto è un'ipotesi da provare una alla volta, non una regola dimostrata. Prima di un nuovo calendario servono i 3 prototipi approvati da Ivan (Reel prodotto, carosello tecnico, contenuto di fiducia). Correzioni dettagliate in testa al report.
+- Caroselli: da provare (per esempio 2 a settimana per 4 settimane) e confrontare con i Reel su salvataggi, richieste e ordini; i benchmark giustificano il test, non garantiscono il risultato. La slide 2 è una seconda apertura. Se dall'app si può, aggiungere musica al carosello.
 - Serie fisse con nome, a rotazione: "Leggi l'etichetta", "Stessa gradazione, olio diverso", "Mito o verità?", "Domanda dai DM", "Come arriva il tuo olio" (quest'ultima solo con foto/clip reali di Ivan).
 - Una sola richiesta, diversa per formato: carosello = "Salva per il prossimo tagliando"; Reel didattico = "Mandalo a chi deve fare il tagliando"; Reel prodotto e storie = "targa e modello in DM (o foto del libretto)". In didascalia una domanda aperta, mai chiedere like.
 - Hashtag: 3 mirati (non 5); parole chiave dentro la didascalia.
 - Zone sicure dei Reel: frase d'apertura, sigle e richiesta entro y=1300; sotto (fino a 1420) solo righe secondarie (fonte, BRT/reso). Margine sinistro almeno 65 px, destra libera da x=850.
 - Fotogramma 0: frase d'apertura + flacone vero insieme. Logo piccolo presente per tutto il video (già in gen_v2).
 - Appena arrivano le clip di Ivan: almeno una clip vera (mano, scaffale, pacco BRT) in ogni Reel.
-- Facebook: test di 2 settimane con link UTM nel primo commento invece che nel testo, poi si confronta.
+- Facebook: il link diretto alla scheda (con UTM) resta nel testo. Un eventuale test con il link nel primo commento si giudica su clic UTM, richieste e ordini, non sulle reazioni.
 - Calendario stagionale: cambio olio prima dell'inverno (ora) e a fine inverno; controllo prima delle vacanze in primavera/estate.
 - Commenti critici: risposta pubblica entro 24 ore lavorative. Recensioni: solo vere, con consenso, anonime, senza scartare le negative.
 - Strumenti: nessuna nuova installazione obbligatoria. Da provare quando serve: rembg con modello birefnet o isnet (non il predefinito, che per uso commerciale è a pagamento) per nuove foto con sfondo. Prima di ingrandire le foto, cercare su Shopify gli originali a risoluzione più alta.
 
 ## Misura in più (ogni domenica, oltre a quella sopra)
-- Condivisioni / copertura per ogni Reel; salvataggi per ogni carosello; DM con targa ricevuti e quanti diventano ordini (li annota Ivan); valutazione di ogni post a 3 giorni.
+- Per ogni contenuto: condivisioni registrate (IGRE21) e copertura con i numeri assoluti, salvataggi, clic UTM; richieste pertinenti (DM/eBay/email con targa o modello) e quanti diventano ordini, con il margine (li annota Ivan); lettura a 72 ore e a 7 giorni.
 
 ## Materiali che servono da Ivan (migliorano subito la qualità)
 - Foto ad alta risoluzione fronte/retro dei flaconi più venduti (le attuali sono circa 470x980 px).

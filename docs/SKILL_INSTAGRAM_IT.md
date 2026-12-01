@@ -5,7 +5,7 @@ Adattata da [instagram-agent-skill](https://github.com/Jakeschincariol/instagram
 ## Reel
 - Si decide nei primi 2 secondi. Apertura scritta a schermo al fotogramma 0, mai un intro, mai il logo come prima scena.
 - Struttura: 0-2 s apertura · 2-7 s perché ti riguarda · corpo, un'idea per inquadratura (cambia l'inquadratura ogni 2-4 s) · ultimi 3 s promessa mantenuta + una sola richiesta.
-- Testo a schermo: massimo 6 parole per riga, dentro la zona sicura (niente sopra y=230 o sotto y=1440, destra libera dagli ultimi 230 px su 1080x1920).
+- Testo a schermo: massimo 6 parole per riga, dentro la zona sicura: niente sopra y=230; apertura, sigle e richiesta entro y=1300 (sotto, fino a 1420, solo righe secondarie); destra libera dagli ultimi 230 px su 1080x1920.
 - Una sola richiesta finale: targa in DM, oppure salva, oppure condividi. Una.
 - Mai numeri inventati: se manca un dato, non si scrive.
 
@@ -38,5 +38,5 @@ Trappole: una domanda che capisce solo chi conosce già la sigla; promesse che i
 
 ## Didascalie
 - La prima riga ripete l'apertura. Poi i fatti (sigle da Shopify), poi l'avviso "decide il libretto", poi la richiesta.
-- "autoevostore.it (link in bio)" in chiusura; massimo 5 hashtag.
+- "autoevostore.it (link in bio)" in chiusura; 3 hashtag mirati (Instagram ne ammette al massimo 5).
 - Su Facebook: link diretto con UTM al posto di "link in bio".

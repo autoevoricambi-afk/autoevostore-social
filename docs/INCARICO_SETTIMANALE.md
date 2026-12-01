@@ -1,6 +1,6 @@
 # Nuovo testo dell'incarico settimanale (da applicare)
 
-Stato al 1/12/2026: l'incarico "AUTO EVO STORE - programmazione social settimanale" è IN PAUSA. L'aggiornamento automatico di questo testo è stato bloccato dal sistema di sicurezza: va applicato da Ivan (Attività pianificate → incarico → Istruzioni) oppure autorizzato esplicitamente in chat. Dopo averlo incollato, riattivare l'interruttore "Attivo".
+Stato al 1/12/2026: testo APPLICATO all'incarico in chat (autorizzazione di Ivan). L'interruttore "Attivo" va riacceso da Ivan: la riattivazione automatica è stata bloccata dal sistema di sicurezza.
 
 ---
 

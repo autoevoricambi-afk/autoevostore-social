@@ -432,7 +432,7 @@ def render_story(spec):
     return im, alt
 
 
-def build():
+def build(PLAN=PLAN, out_json='piano_v2_dic.json'):
     os.makedirs(OUT, exist_ok=True)
     plan = []
     for e in PLAN:
@@ -474,7 +474,7 @@ def build():
                     title = txt.split('\n')[0]
                 item.update(kind='reel', media=[RAW + mp4], thumb=RAW + jpg, alts=[alt], text=txt, tags=e['tags'], fb_link=link, fb_title=title)
         plan.append(item); print(d, flush=True)
-    json.dump(plan, open(ROOT + '/data/piano_v2_dic.json', 'w'), ensure_ascii=False, indent=1)
+    json.dump(plan, open(ROOT + '/data/' + out_json, 'w'), ensure_ascii=False, indent=1)
 
 
 if __name__ == '__main__':

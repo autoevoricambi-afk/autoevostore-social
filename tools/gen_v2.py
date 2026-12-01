@@ -366,7 +366,8 @@ FOOT_IG = "\n\nSpedizione gratuita in Italia 24/48 ore con BRT · reso entro 14 
 
 
 def cap_prod(p, first):
-    full = f"{p['name'][0]} ({p['name'][1].split('·')[-1].strip()})"
+    n1 = p['name'][1].split('·')[0].strip()
+    full = (p['name'][0] + ('' if n1.startswith('flacone') else ' ' + n1)) + ' (flacone 1 L)'
     return (f"{first}\n\n{full} riporta in scheda: {' · '.join(p['specs'])}.\n\n"
             f"{' '.join(p['warn'])} {' '.join(p['warn_mark'])}\n\n"
             "Mandaci la targa in DM: controlliamo noi la sigla giusta.")
@@ -466,7 +467,7 @@ def build():
                     p = e['prod']
                     txt = cap_prod(p, e['first']); alt = f"Reel {p['name'][0]}: flacone reale e sigle in scheda {', '.join(p['specs'])}."
                     link = SITE + '/products/' + p['handle'] + UTM.format(d=d, h=hh, t='reel')
-                    title = p['name'][0]
+                    title = (p['name'][0] + ' ' + p['name'][1].split('·')[0].strip()).replace(' flacone 1 L', '')
                 else:
                     txt, alt = e['text'], e['alt']
                     link = SITE + e['fb'] + UTM.format(d=d, h=hh, t='reel')

@@ -113,3 +113,12 @@
 - Controllo: tutti i link e le sigle usati vengono da data/reel_prodotto_plan.json e titoli Shopify ACTIVE con scorta>0 (verifica 29/11); QC regole fisse sui payload: 0 problemi.
 - Prossimo giorno scoperto per storie/Reel: 21/12 (coprire entro 6/12 fino ad almeno 27/12). Servono Reel con gancio nuovo per i prodotti rimasti.
 - Da decidere dal titolare: la campagna kit usa testi/UTM diversi dal runbook; scorte basse BMW LL-04 (2), ENI i-Sigma 20 L (2).
+
+## 2026-12-01 — nuova direzione creativa e riconfigurazione (richiesta del titolare)
+- Audit della coda (mattina) + analisi Metricool 6/10-1/12: Reel IG circa 88% scorrimento entro 3 s, tempo medio 1-5,5 s, 0 salvataggi/condivisioni; feed 1-5 persone raggiunte; FB Reel 191 e 194 views sugli ultimi due (26/11 kit Panda, 30/11 serie 5W-40).
+- Incarico settimanale messo in pausa dal titolare, poi riscritto e riattivato (vedi sotto). Direzione creativa approvata: data/direzione_creativa.md. Skill Instagram adattata in italiano: docs/SKILL_INSTAGRAM_IT.md (fonte MIT).
+- Sostituiti su Metricool con il nuovo stile (stessi slot, aggiornamento in place): feed 9/12 Reel didattico 5W-30, 11/12 carosello "4 dati", 13/12 Reel Mobil 1 ESP, 14/12 Reel Mannol ATF Dexron III, 16/12 carosello "Leggi l'etichetta" (Petronas XS), 17/12 Reel didattico ACEA C2/C3, 18/12 Reel Selenia WR Diesel, 19/12 12:00 Reel Castrol EDGE 0W-20 C5, 20/12 carosello fiducia "Come lavoriamo"; 22 storie 9-20/12 (anteprima 12:30, domanda/servizio 19:00). Media in media/2026-12-v2, piano data/piano_v2_dic.json.
+- Invariati: contenuti vecchio stile 2-8/12 (troppo vicini per sostituirli) e i post della campagna kit.
+- Campagna kit: su Instagram (1, 3, 8, 10, 12, 15/12) "Nello Shop del profilo" sostituito con "autoevostore.it (link in bio)" + servizio + hashtag. Kit Panda 1.0 Hybrid 5/12 (contiene Selenia ECO2 0W-20): Instagram messo in BOZZA; Facebook 10:30 NON modificato (azione bloccata dal sistema di sicurezza) -> decisione del titolare.
+- Audit SEO negozio (solo lettura): titoli e meta description prodotto presenti sui 60 prodotti più forniti; 59 immagini su 234 senza testo alternativo; meta description di marca duplicate; 6 collezioni pubblicate con 0 prodotti; doppioni "kit tagliando" (pagina bozza + pagina + collezione). Nessuna modifica al negozio.
+- Prossimo giorno scoperto: 21/12.
